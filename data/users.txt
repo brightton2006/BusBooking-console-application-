@@ -1,0 +1,2 @@
+bright,10,USER
+admin,admin123,ADMIN

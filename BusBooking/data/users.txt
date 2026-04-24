@@ -1,0 +1,3 @@
+bright,10,USER
+bright,10,USER
+bright,10,USER
